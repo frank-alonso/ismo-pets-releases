@@ -1,0 +1,25 @@
+Copyright (c) 2026 Frank Alonso. All rights reserved.
+
+This repository contains compiled firmware binaries, cryptographic manifests, and
+release metadata for the ISMO Pets virtual-pet device. These artifacts are
+distributed for the sole purpose of over-the-air (OTA) firmware delivery to
+devices manufactured or authorized by Frank Alonso.
+
+ALL RIGHTS RESERVED.
+
+No license is granted, express or implied, to:
+  - copy, modify, redistribute, or re-host the binaries
+  - reverse-engineer, disassemble, or decompile the firmware
+  - extract, reuse, or redistribute the cryptographic signing keys or signatures
+  - use the manifest format or signing protocol in derivative products
+  - mirror this repository or its artifacts on any other service
+
+The firmware binaries are covered by additional proprietary licenses embedded
+within them. Use of any device running this firmware is governed by the
+separate ISMO Pets Device End User License Agreement.
+
+This repository is made public solely to enable unauthenticated HTTPS fetching
+by authorized ISMO Pets devices performing OTA updates. Public visibility is
+NOT a grant of any rights under copyright law.
+
+For licensing inquiries, contact: frankpalonso@gmail.com
